@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/CodePractice.iml" filepath="$PROJECT_DIR$/.idea/CodePractice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/_001_Relationships/_001_Relationships.iml" filepath="$PROJECT_DIR$/_001_Relationships/_001_Relationships.iml" />
+      <module fileurl="file://$PROJECT_DIR$/_002SOLIDPrinciples/_002SOLIDPrinciples.iml" filepath="$PROJECT_DIR$/_002SOLIDPrinciples/_002SOLIDPrinciples.iml" />
+    </modules>
+  </component>
+</project>
